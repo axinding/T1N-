@@ -1,0 +1,17 @@
+figurations": [
+    {
+      "name": "Win32",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "D:/Project/T1N_VAVE/10_SouceCode/app/APP/include",
+        "D:/Project/T1N_VAVE/10_SouceCode/app/APP/diag",
+        "C:Path/To/Compiler/Include"
+		"D:/Project/T1N_VAVE/10_SouceCode/app/APP/Task/CAN_Task"
+		"D:/Project/T1N_VAVE/10_SouceCode/app/APP/Task/HALL_TASK"
+      ],
+      "compilerPath": "C:/Path/To/Compiler/bin/gcc.exe",
+      // ...其他配置项...
+    }
+  ],
+  "version": 4
+}
